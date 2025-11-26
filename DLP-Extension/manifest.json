@@ -1,0 +1,18 @@
+{
+  "manifest_version": 2,
+  "name": "DLP URL Tracker",
+  "version": "1.0",
+  "description": "Tracks active tab URL and sends it to the local DLP agent.",
+  "permissions": [
+    "tabs",
+    "http://127.0.0.1:5005/*"
+  ],
+  "background": {
+    "scripts": ["background.js"]
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "dlp-url-tracker@example.com"
+    }
+  }
+}

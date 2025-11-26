@@ -1,0 +1,68 @@
+# .gitignore for DLP-Detect
+# Ignore common IDE, OS, and build artifacts. Keep the extension sources.
+
+# Visual Studio / .NET
+.vs/
+*.user
+*.suo
+*.userosscache
+*.csproj.user
+*.cache
+*.log
+
+# Build folders
+[Bb]in/
+[Oo]bj/
+**/bin/
+**/obj/
+
+# DLP-Detect-Agent specific outputs (explicit)
+DLP-Detect-Agent/bin/
+DLP-Detect-Agent/obj/
+DLP-Detect-Agent/**/bin/
+DLP-Detect-Agent/**/obj/
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+*.DotSettings
+*.DotSettings.user
+
+# VS Code
+.vscode/
+
+# NuGet and packages
+*.nupkg
+packages/
+project.lock.json
+project.fragment.lock.json
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# Testing and coverage
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+
+# Logs and temp
+*.log
+*.tmp
+*.temp
+
+# Binaries and symbols (optional -- exclude if you commit libs intentionally)
+*.dll
+*.exe
+*.pdb
+*.ilk
+*.meta
+
+# Other
+node_modules/
+
+# Keep extension assets (do not ignore DLP-Extension/)
+# If you want to ignore specific files in the extension, add them explicitly here.
